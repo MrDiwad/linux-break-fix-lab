@@ -1,0 +1,5 @@
+[
+  "ufw ma zasadę domyślną i listę wyjątków. Sprawdź, co się dzieje teraz: `sudo ufw status verbose`.",
+  "Składnię znajdziesz w `man ufw`: `allow`, `default`, `enable`. Zastanów się, w jakiej kolejności to zrobić, żeby nie odciąć sobie SSH.",
+  "Najpierw dodaj wyjątki dla portów 22 i 80, a dopiero potem włącz zaporę. Domyślnie ufw blokuje wtedy cały pozostały ruch przychodzący."
+]

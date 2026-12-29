@@ -1,0 +1,14 @@
+{
+  "id": "3.4",
+  "nazwa": "Tylko dla biura",
+  "typ": "Zbuduj",
+  "temat": "ufw, adresy źródłowe",
+  "poziom": "średni",
+  "czas": 20,
+  "host": "panel-02",
+  "restart": true,
+  "klienci": [
+    "biuro-01",
+    "obcy-01"
+  ]
+}

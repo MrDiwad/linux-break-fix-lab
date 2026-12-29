@@ -1,0 +1,13 @@
+{
+  "id": "3.2",
+  "nazwa": "Mury",
+  "typ": "Zbuduj",
+  "temat": "ufw",
+  "poziom": "łatwy",
+  "czas": 15,
+  "host": "www-04",
+  "restart": true,
+  "klienci": [
+    "biuro-01"
+  ]
+}

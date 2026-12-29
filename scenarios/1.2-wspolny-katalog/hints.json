@@ -1,0 +1,5 @@
+[
+  "Sprawdź, do kogo i do jakiej grupy należą pliki w `/srv/oferta`, a potem zobacz, co się dzieje z właścicielem i prawami pliku, który dopiero tworzysz jako Ania.",
+  "Pliki, które już są, i pliki przyszłe to dwa osobne problemy. Przydadzą się wspólna grupa (`man groupadd`, `man usermod`) i bit setgid na katalogu (`man chmod`). Druga droga to domyślne listy dostępu (`man setfacl`, szukaj słowa „default”).",
+  "Nowy plik dostaje grupę główną twórcy, więc wspólna grupa sama nie wystarczy. Bit setgid na katalogu sprawia, że nowe pliki i podkatalogi przejmują grupę katalogu. Ustaw go też na podkatalogach, które już istnieją."
+]

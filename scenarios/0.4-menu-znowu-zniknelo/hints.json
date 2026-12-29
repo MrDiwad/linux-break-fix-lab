@@ -1,0 +1,5 @@
+[
+  "Obejrzyj cały wynik `systemctl status kantyna`, nie tylko linię o tym, czy usługa działa.",
+  "Działanie teraz i start razem z systemem to w systemd dwie osobne rzeczy. W wyniku `status` drugą widać w linii `Loaded`.",
+  "Szukasz w `man systemctl` komendy, która włącza usługę przy starcie systemu. Sama komenda `start` tego nie robi."
+]

@@ -1,0 +1,10 @@
+{
+  "id": "2.2",
+  "nazwa": "U mnie działa",
+  "typ": "Napraw",
+  "temat": "porty i połączenia",
+  "poziom": "łatwy",
+  "czas": 20,
+  "host": "api-01",
+  "restart": true
+}

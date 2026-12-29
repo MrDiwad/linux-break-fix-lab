@@ -1,0 +1,13 @@
+{
+  "id": "3.1",
+  "nazwa": "Kto tu nasłuchuje",
+  "typ": "Zbadaj",
+  "temat": "porty i ufw",
+  "poziom": "łatwy",
+  "czas": 10,
+  "host": "www-03",
+  "restart": false,
+  "klienci": [
+    "biuro-01"
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  "Uruchom `raport-dnia` i przeczytaj dokładnie, co odpowiada powłoka. „Nie ma takiej komendy” i „nie wolno” to dwa różne problemy.",
+  "Znajdź plik skryptu i obejrzyj jego prawa przez `ls -l`. Porównaj je z innym programem, który działa, na przykład `/usr/bin/man`.",
+  "Żeby plik dało się uruchomić, potrzebuje prawa wykonywania (`x`). Sprawdź w `man chmod`, jak dodać je wszystkim, a nie tylko właścicielowi."
+]

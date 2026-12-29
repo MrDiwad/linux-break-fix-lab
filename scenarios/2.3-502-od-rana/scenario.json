@@ -1,0 +1,10 @@
+{
+  "id": "2.3",
+  "nazwa": "502 od rana",
+  "typ": "Napraw",
+  "temat": "strona WWW",
+  "poziom": "średni",
+  "czas": 30,
+  "host": "www-01",
+  "restart": true
+}

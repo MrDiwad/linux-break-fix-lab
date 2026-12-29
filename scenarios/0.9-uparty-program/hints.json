@@ -1,0 +1,5 @@
+[
+  "Znajdź najpierw winnego: który proces zużywa procesor i do kogo należy.",
+  "Procesy pokazuje na żywo `top`, a listę `ps aux`. Oba programy są w Pythonie, więc patrz na użytkownika i całą komendę, a nie na nazwę.",
+  "Zwykły `kill` tylko prosi program o zakończenie i program może to zignorować. W `man 7 signal` znajdź sygnał, którego nie da się zignorować."
+]

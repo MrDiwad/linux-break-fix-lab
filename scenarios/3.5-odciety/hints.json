@@ -1,0 +1,5 @@
+[
+  "Podziel problem na dwa pytania: czy SSH w ogóle działa i na jakim porcie, oraz co przepuszcza firewall.",
+  "Porównaj `sudo ss -tlnp` z `sudo ufw status`. Czytaj numery portów cyfra po cyfrze.",
+  "SSH słucha na 2222, a w firewallu ktoś zrobił literówkę. `OpenSSH` na liście to gotowy profil: `sudo ufw app info OpenSSH` pokaże, jaki port otwiera."
+]

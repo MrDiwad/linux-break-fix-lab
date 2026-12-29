@@ -1,0 +1,1 @@
+ufw allow 22/tcp; ufw allow 80/tcp

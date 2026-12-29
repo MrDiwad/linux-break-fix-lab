@@ -1,0 +1,10 @@
+{
+  "id": "2.1",
+  "nazwa": "Panel nie wstał",
+  "typ": "Napraw",
+  "temat": "usługi",
+  "poziom": "łatwy",
+  "czas": 20,
+  "host": "biuro-01",
+  "restart": true
+}

@@ -1,0 +1,5 @@
+[
+  "Porównaj dwie liczby: ile zajętego miejsca widzi system plików, a ile dają razem pliki, które możesz na nim policzyć.",
+  "Pierwszą liczbę podaje `df`, drugą `du`. Gdy się nie zgadzają, przyda się `lsof` (`man lsof`, opcja `+L1`): pokazuje pliki, których nie ma już w żadnym katalogu.",
+  "Usunięcie pliku kasuje tylko jego nazwę. Miejsce wraca, gdy ostatni proces, który ma go otwartego, go zamknie. Ustal, który proces trzyma skasowany plik, i spraw, żeby go puścił."
+]

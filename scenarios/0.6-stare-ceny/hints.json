@@ -1,0 +1,5 @@
+[
+  "Sprawdź stan usługi `cennik` i przeczytaj jej log. Co dokładnie jej przeszkadza?",
+  "Na jednym porcie może słuchać tylko jeden program. Kto zajmuje dany port, pokaże `ss` z opcjami `-tlnp`, uruchomione przez `sudo`.",
+  "Port trzyma stara wersja, która też jest usługą. Do jakiej usługi należy proces, powie `systemctl status NUMER_PROCESU`. Pomyśl też, co zrobi po restarcie serwera."
+]

@@ -1,0 +1,373 @@
+[
+ {
+  "nr": 0,
+  "nazwa": "Podstawy",
+  "zadania": []
+ },
+ {
+  "nr": 1,
+  "nazwa": "Linux w praktyce",
+  "zadania": [
+   {
+    "id": "1.1",
+    "nazwa": "Kto tu był w nocy",
+    "typ": "Zbadaj",
+    "temat": "logi, tekst w potoku",
+    "poziom": "średni",
+    "czas": 40
+   },
+   {
+    "id": "1.2",
+    "nazwa": "Wspólny katalog",
+    "typ": "Zbuduj",
+    "temat": "użytkownicy, uprawnienia",
+    "poziom": "średni",
+    "czas": 25
+   },
+   {
+    "id": "1.3",
+    "nazwa": "Nieznajomy proces",
+    "typ": "Zbadaj",
+    "temat": "procesy",
+    "poziom": "średni",
+    "czas": 25
+   },
+   {
+    "id": "1.4",
+    "nazwa": "Koniec z oknem terminala",
+    "typ": "Zbuduj",
+    "temat": "systemd",
+    "poziom": "średni",
+    "czas": 35
+   },
+   {
+    "id": "1.5",
+    "nazwa": "Kopia o trzeciej",
+    "typ": "Zbuduj",
+    "temat": "cron i timery",
+    "poziom": "średni",
+    "czas": 40
+   },
+   {
+    "id": "1.6",
+    "nazwa": "Baza wraca z kopii",
+    "typ": "Zbuduj",
+    "temat": "bazy danych, kopie zapasowe",
+    "poziom": "średni",
+    "czas": 40
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "nazwa": "Troubleshooting",
+  "zadania": [
+   {
+    "id": "2.1",
+    "nazwa": "Panel nie wstał",
+    "typ": "Napraw",
+    "temat": "usługi",
+    "poziom": "łatwy",
+    "czas": 20
+   },
+   {
+    "id": "2.2",
+    "nazwa": "U mnie działa",
+    "typ": "Napraw",
+    "temat": "porty i połączenia",
+    "poziom": "łatwy",
+    "czas": 20
+   },
+   {
+    "id": "2.3",
+    "nazwa": "502 od rana",
+    "typ": "Napraw",
+    "temat": "strona WWW",
+    "poziom": "średni",
+    "czas": 30
+   },
+   {
+    "id": "2.4",
+    "nazwa": "Brak miejsca",
+    "typ": "Napraw",
+    "temat": "dyski",
+    "poziom": "średni",
+    "czas": 30
+   },
+   {
+    "id": "2.5",
+    "nazwa": "Serwer muli",
+    "typ": "Napraw",
+    "temat": "obciążenie",
+    "poziom": "średni",
+    "czas": 30
+   },
+   {
+    "id": "2.6",
+    "nazwa": "Kłódka zniknęła",
+    "typ": "Napraw",
+    "temat": "HTTPS i certyfikaty",
+    "poziom": "średni",
+    "czas": 30
+   },
+   {
+    "id": "2.7",
+    "nazwa": "Nie znam takiego hosta",
+    "typ": "Napraw",
+    "temat": "DNS",
+    "poziom": "trudny",
+    "czas": 30
+   },
+   {
+    "id": "2.8",
+    "nazwa": "Poniedziałek, 8:40",
+    "typ": "Napraw",
+    "temat": "przekrojowy, całe działy 1 i 2",
+    "poziom": "trudny",
+    "czas": 60
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "nazwa": "Sieć i firewall",
+  "zadania": [
+   {
+    "id": "3.1",
+    "nazwa": "Kto tu nasłuchuje",
+    "typ": "Zbadaj",
+    "temat": "porty, podgląd ruchu",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "3.2",
+    "nazwa": "Mury",
+    "typ": "Zbuduj",
+    "temat": "ufw",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "3.3",
+    "nazwa": "Sklep tylko dla mnie",
+    "typ": "Napraw",
+    "temat": "firewall",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "3.4",
+    "nazwa": "Tylko dla biura",
+    "typ": "Zbuduj",
+    "temat": "ufw, adresy źródłowe",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.5",
+    "nazwa": "Odcięty",
+    "typ": "Napraw",
+    "temat": "firewall, SSH, konsola awaryjna",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.6",
+    "nazwa": "Te same mury, bez ufw",
+    "typ": "Zbuduj",
+    "temat": "iptables",
+    "poziom": "trudny"
+   },
+   {
+    "id": "3.7",
+    "nazwa": "Natręci",
+    "typ": "Zbuduj",
+    "temat": "fail2ban",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.8",
+    "nazwa": "Klucz nie pasuje",
+    "typ": "Napraw",
+    "temat": "SSH",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.9",
+    "nazwa": "Dwie sieci, jeden router",
+    "typ": "Zbuduj",
+    "temat": "routing",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.10",
+    "nazwa": "Cisza po drugiej stronie",
+    "typ": "Napraw",
+    "temat": "routing",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.11",
+    "nazwa": "Wyjście na świat",
+    "typ": "Zbuduj",
+    "temat": "NAT",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.12",
+    "nazwa": "Gość z zewnątrz",
+    "typ": "Zbuduj",
+    "temat": "DNAT",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.13",
+    "nazwa": "Przez bastion",
+    "typ": "Zbuduj",
+    "temat": "SSH przez maszynę pośrednią",
+    "poziom": "średni"
+   },
+   {
+    "id": "3.14",
+    "nazwa": "Paczka ginie po drodze",
+    "typ": "Napraw",
+    "temat": "przekrojowy, cały dział 3",
+    "poziom": "trudny"
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "nazwa": "Git i Docker",
+  "zadania": [
+   {
+    "id": "4.1",
+    "nazwa": "Historia jednego pliku",
+    "typ": "Zbadaj",
+    "temat": "Git: czytanie historii",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "4.2",
+    "nazwa": "Cofnij, ale nie wszystko",
+    "typ": "Napraw",
+    "temat": "Git: cofanie zmian",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "4.3",
+    "nazwa": "Konflikt w piątek",
+    "typ": "Napraw",
+    "temat": "Git: gałęzie i konflikty",
+    "poziom": "średni"
+   },
+   {
+    "id": "4.4",
+    "nazwa": "Wczoraj jeszcze działało",
+    "typ": "Zbadaj",
+    "temat": "Git: szukanie zmiany",
+    "poziom": "średni"
+   },
+   {
+    "id": "4.5",
+    "nazwa": "Pierwszy kontener",
+    "typ": "Zbuduj",
+    "temat": "Docker: uruchamianie, porty",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "4.6",
+    "nazwa": "Pierwszy obraz",
+    "typ": "Zbuduj",
+    "temat": "Docker: Dockerfile",
+    "poziom": "łatwy"
+   },
+   {
+    "id": "4.7",
+    "nazwa": "Znika po sekundzie",
+    "typ": "Napraw",
+    "temat": "Docker: diagnoza",
+    "poziom": "średni"
+   },
+   {
+    "id": "4.8",
+    "nazwa": "Dane mają przetrwać",
+    "typ": "Zbuduj",
+    "temat": "Docker: wolumeny",
+    "poziom": "średni"
+   },
+   {
+    "id": "4.9",
+    "nazwa": "Nie widzą się",
+    "typ": "Napraw",
+    "temat": "Docker: sieć",
+    "poziom": "średni"
+   },
+   {
+    "id": "4.10",
+    "nazwa": "Dwie strony, jeden adres IP",
+    "typ": "Zbuduj",
+    "temat": "compose, reverse proxy",
+    "poziom": "trudny"
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "nazwa": "CI/CD, monitoring, Ansible",
+  "zadania": [
+   {
+    "id": "5.1",
+    "nazwa": "Pierwszy pipeline",
+    "typ": "Zbuduj",
+    "temat": "CI",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.2",
+    "nazwa": "Czerwony build",
+    "typ": "Napraw",
+    "temat": "CI",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.3",
+    "nazwa": "Wdrożenie i odwrót",
+    "typ": "Zbuduj",
+    "temat": "CD, wycofanie wersji",
+    "poziom": "trudny"
+   },
+   {
+    "id": "5.4",
+    "nazwa": "Alert, który ma sens",
+    "typ": "Zbuduj",
+    "temat": "monitoring",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.5",
+    "nazwa": "Wykres kłamie",
+    "typ": "Zbadaj",
+    "temat": "metryki",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.6",
+    "nazwa": "Pierwszy playbook",
+    "typ": "Zbuduj",
+    "temat": "Ansible",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.7",
+    "nazwa": "Drugi przebieg",
+    "typ": "Napraw",
+    "temat": "Ansible",
+    "poziom": "średni"
+   },
+   {
+    "id": "5.8",
+    "nazwa": "Feniks na sucho",
+    "typ": "Zbuduj",
+    "temat": "odtworzenie serwera",
+    "poziom": "trudny"
+   }
+  ]
+ }
+]

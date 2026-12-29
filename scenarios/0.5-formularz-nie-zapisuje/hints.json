@@ -1,0 +1,5 @@
+[
+  "Wyślij próbne zgłoszenie, a potem zajrzyj do logu usługi: `journalctl -u formularz`.",
+  "Porównaj dwie rzeczy: na jakim użytkowniku działa usługa (`systemctl cat formularz`) i do kogo należy plik (`ls -l`).",
+  "Plik po przenosinach należy do roota i tylko root może w nim pisać. Zmień właściciela (`man chown`), zamiast otwierać plik wszystkim."
+]

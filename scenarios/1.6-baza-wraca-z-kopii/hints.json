@@ -1,0 +1,5 @@
+[
+  "Zanim cokolwiek wczytasz, sprawdź same kopie. Najnowsza nie musi być dobra: czy da się ją w całości rozpakować?",
+  "Plik `.gz` sprawdzisz przez `gzip -t`. To zwykły tekst z komendami SQL, więc możesz go też podejrzeć przez `zless`. Zwróć uwagę, do kogo mają należeć tabele.",
+  "Kopia zawiera tabele i dane, ale nie zakłada użytkownika ani bazy. Utwórz najpierw użytkownika z hasłem z `db.env` (`CREATE ROLE ... LOGIN PASSWORD`), potem bazę z tym właścicielem, a na końcu wczytaj plik przez `psql`."
+]

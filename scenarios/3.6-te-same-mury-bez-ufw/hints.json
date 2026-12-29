@@ -1,0 +1,5 @@
+[
+  "Ruch przychodzący do serwera przechodzi przez łańcuch `INPUT`. Ma on politykę domyślną i listę reguł czytanych od góry: `sudo iptables -L INPUT -n -v --line-numbers`.",
+  "Oprócz portów 22 i 80 musisz przepuścić dwie rzeczy, o które ufw dbał za Ciebie: ruch wewnątrz serwera (interfejs `lo`) i odpowiedzi na połączenia, które serwer sam nawiązał (moduł `conntrack`, stany w `man iptables-extensions`).",
+  "Najpierw dodaj wszystkie reguły `ACCEPT`, a dopiero na końcu zmień politykę `INPUT` na `DROP`. Reguły żyją tylko w pamięci, więc zapisz je przez `sudo netfilter-persistent save`."
+]

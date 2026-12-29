@@ -1,0 +1,5 @@
+[
+  "Najpierw uruchom aplikację ręcznie dokładnie według README i zobacz, że działa. Każda linijka instrukcji odpowiada jednemu ustawieniu usługi.",
+  "Własne usługi opisuje się w plikach w `/etc/systemd/system`. Sekcję `[Service]` tłumaczą `man systemd.service` i `man systemd.exec`. Gotowe pliki do podejrzenia pokaże `systemctl cat cron`.",
+  "Poza komendą startową usługa musi znać katalog roboczy, zmienną środowiskową, użytkownika i zasadę wznawiania. Start razem z systemem zależy od sekcji `[Install]` i osobnego włączenia usługi. Po każdej zmianie pliku systemd trzeba o niej powiadomić."
+]

@@ -1,0 +1,13 @@
+{
+  "id": "2.6",
+  "nazwa": "Kłódka zniknęła",
+  "typ": "Napraw",
+  "temat": "HTTPS i certyfikaty",
+  "poziom": "średni",
+  "czas": 30,
+  "host": "www-08",
+  "restart": true,
+  "aliasy": [
+    "sklep.firma.lan"
+  ]
+}

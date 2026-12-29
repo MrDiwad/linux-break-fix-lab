@@ -1,0 +1,5 @@
+[
+  "Potrzebujesz dwóch list: co na serwerze słucha i co przepuszcza firewall. Odpowiedzi wynikają z ich porównania.",
+  "Pierwszą listę da `sudo ss -tlnp`, drugą `sudo ufw status`. W `ss` patrz też na adres przed portem.",
+  "`127.0.0.1` oznacza tylko ten serwer, `0.0.0.0` wszystkich. Port spoza listy ufw jest zablokowany, bo domyślna zasada to `deny (incoming)`: zobacz `sudo ufw status verbose`."
+]

@@ -1,0 +1,13 @@
+{
+  "id": "3.5",
+  "nazwa": "Odcięty",
+  "typ": "Napraw",
+  "temat": "SSH i firewall",
+  "poziom": "średni",
+  "czas": 20,
+  "host": "app-02",
+  "restart": true,
+  "klienci": [
+    "biuro-01"
+  ]
+}

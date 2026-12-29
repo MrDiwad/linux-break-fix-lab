@@ -1,0 +1,1 @@
+sleep 2; printf 'uzytkownik: metryki\nplik: /usr/local/lib/agent/zbieracz.py\nstart: /etc/cron.d/sysagent\nport: 9187\ndane: /var/lib/agent/probki.db\n' > /home/dawid/raport.txt; pkill -f '[z]bieracz.py'

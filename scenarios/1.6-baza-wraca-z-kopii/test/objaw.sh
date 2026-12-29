@@ -1,0 +1,1 @@
+for _ in $(seq 10); do pg_isready -q -h 127.0.0.1 && break; sleep 1; done; cd /; ! runuser -u postgres -- psql -Atc 'select datname from pg_database' | grep -q sklep && [ $(ls /var/backups/sklep/*.gz | wc -l) = 3 ]

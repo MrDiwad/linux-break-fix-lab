@@ -1,0 +1,1 @@
+ufw default allow incoming

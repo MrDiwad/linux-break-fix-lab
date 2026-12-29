@@ -1,0 +1,13 @@
+{
+  "id": "3.6",
+  "nazwa": "Te same mury, bez ufw",
+  "typ": "Zbuduj",
+  "temat": "iptables",
+  "poziom": "trudny",
+  "czas": 40,
+  "host": "www-05",
+  "restart": true,
+  "klienci": [
+    "biuro-01"
+  ]
+}

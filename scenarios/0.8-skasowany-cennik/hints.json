@@ -1,0 +1,5 @@
+[
+  "Zanim cokolwiek przywrócisz, obejrzyj, co jest w kopii i pod jakimi ścieżkami.",
+  "Plik `.tar.gz` obsługuje `tar` (`man tar`): osobna opcja wypisuje zawartość, osobna rozpakowuje. Można rozpakować tylko wybrane pliki.",
+  "Ścieżki w archiwum zaczynają się od `var/www/...`, bez ukośnika, a `tar` rozpakowuje względem bieżącego katalogu. Pomoże opcja `-C`. Bezpieczniej najpierw rozpakować do `/tmp` i obejrzeć."
+]

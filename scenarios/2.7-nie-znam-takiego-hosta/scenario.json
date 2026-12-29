@@ -1,0 +1,13 @@
+{
+  "id": "2.7",
+  "nazwa": "Nie znam takiego hosta",
+  "typ": "Napraw",
+  "temat": "DNS",
+  "poziom": "trudny",
+  "czas": 30,
+  "host": "app-04",
+  "restart": true,
+  "aliasy": [
+    "repo.firma.lan"
+  ]
+}

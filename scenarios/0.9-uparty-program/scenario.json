@@ -1,0 +1,11 @@
+{
+  "id": "0.9",
+  "nazwa": "Uparty program",
+  "typ": "Napraw",
+  "temat": "procesy",
+  "poziom": "łatwy",
+  "czas": 10,
+  "host": "biuro-03",
+  "restart": false,
+  "wznow": true
+}

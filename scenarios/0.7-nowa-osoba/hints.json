@@ -1,0 +1,5 @@
+[
+  "Masz dwa zadania: założyć jedno konto i zamknąć drugie. Zobacz, jak wygląda konto innej osoby z projektu: `id kasia` i `getent passwd kasia`.",
+  "Konta zakłada `useradd`, a zmienia `usermod` (`man useradd`, `man usermod`). Sprawdź, które opcje tworzą katalog domowy, ustawiają powłokę i dodają do grupy.",
+  "Zablokowanie hasła nie wystarczy, bo klucz SSH działa bez hasła. Można wygasić całe konto (`--expiredate`) albo ustawić mu powłokę `/usr/sbin/nologin`."
+]

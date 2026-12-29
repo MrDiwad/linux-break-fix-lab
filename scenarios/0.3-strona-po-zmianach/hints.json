@@ -1,0 +1,5 @@
+[
+  "Zacznij od stanu usługi nginx. Jeśli nie działa, powód jest w jej logu.",
+  "Nginx ma wbudowane sprawdzanie konfiguracji, bez uruchamiania serwera: zobacz opcje w `man nginx`. Podaje plik i numer linii.",
+  "Numer linii pokazuje miejsce, w którym nginx się pogubił, a błąd bywa linię wyżej. Porównaj końcówki linii w nowym fragmencie z resztą pliku."
+]

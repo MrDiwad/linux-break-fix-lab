@@ -1,0 +1,5 @@
+[
+  "Noc zaczyna się przed północą. Zobacz, jakie pliki leżą obok `auth.log` i `access.log`.",
+  "Wystarczy potok: `grep` wybiera linie, `awk` wycina kolumnę, a `sort` i `uniq -c` liczą powtórzenia. Zajrzyj do `man uniq` i zwróć uwagę, czego wymaga od danych na wejściu.",
+  "Potrzebujesz razem plików bieżących i tych z końcówką `.1`, ale z wczoraj tylko od 22:00. Godziny w obu logach mają stałą szerokość, więc `awk` może je porównywać jak zwykły tekst. Pamiętaj, że nazwa konta przesuwa numery kolumn, gdy w linii jest `invalid user`."
+]

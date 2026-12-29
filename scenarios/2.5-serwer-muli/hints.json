@@ -1,0 +1,5 @@
+[
+  "Zacznij od `top`. Zauważ, czy przez cały czas widzisz te same numery procesów.",
+  "Procesy znikają i pojawiają się nowe, więc zabijanie ich nic nie da. Szukaj tego, kto je uruchamia: `ps -ef --forest` albo kolumna PPID.",
+  "Rodzic to usługa `galeria`. Prześledź, co uruchamia (`systemctl cat galeria`) i skąd bierze ustawienia. Jak długo odpoczywa między rundami?"
+]

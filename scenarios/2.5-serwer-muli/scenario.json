@@ -1,0 +1,10 @@
+{
+  "id": "2.5",
+  "nazwa": "Serwer muli",
+  "typ": "Napraw",
+  "temat": "obciążenie",
+  "poziom": "średni",
+  "czas": 30,
+  "host": "www-07",
+  "restart": true
+}

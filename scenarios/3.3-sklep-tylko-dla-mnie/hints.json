@@ -1,0 +1,5 @@
+[
+  "Odtwórz problem z `biuro-01`. Czy to timeout, czy „connection refused”? To zawęża poszukiwania.",
+  "Skoro to timeout, obejrzyj reguły: `sudo ufw status`. Przeczytaj całą linię z portem 8080, nie tylko numer.",
+  "Strony WWW używają protokołu TCP. Reguła po ukośniku ma inny protokół."
+]

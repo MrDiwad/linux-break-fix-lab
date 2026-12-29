@@ -1,0 +1,5 @@
+[
+  "Do szukania po nazwie, typie i rozmiarze jest jedno narzędzie, a do szukania w treści drugie. Zwykłe `ls` nie pokazuje wszystkiego.",
+  "`find` przeszukuje podkatalogi razem z ukrytymi (`man find`: `-name`, `-type`, `-size`). Treść przeszukasz przez `grep` z opcją rekurencyjną.",
+  "Katalog też może mieć nazwę z końcówką `.log`, więc ogranicz `find` do zwykłych plików. Rozmiar dla każdego pliku wypisze `-printf`, a wynik możesz posortować."
+]

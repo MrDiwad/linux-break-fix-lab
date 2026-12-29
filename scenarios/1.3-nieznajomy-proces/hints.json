@@ -1,0 +1,5 @@
+[
+  "Zacznij od procesu: użytkownik, PID i pełna komenda. Reszta odpowiedzi wynika z tego, co ten PID ma otwarte i kto go uruchomił.",
+  "`sudo lsof -p PID` pokazuje otwarte pliki, porty i katalog, w którym proces pracuje. Kto uruchomił proces, podpowie `systemctl status PID` albo `ps -ef --forest`.",
+  "Proces należy do `cron.service`, więc uruchamia go harmonogram, a nie własna usługa. Zadania crona leżą w kilku miejscach: `crontab -l` użytkowników, `/etc/crontab` i `/etc/cron.d/`. Zwróć uwagę na `@reboot` w `man 5 crontab`."
+]

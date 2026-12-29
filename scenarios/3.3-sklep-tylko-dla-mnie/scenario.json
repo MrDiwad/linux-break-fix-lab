@@ -1,0 +1,13 @@
+{
+  "id": "3.3",
+  "nazwa": "Sklep tylko dla mnie",
+  "typ": "Napraw",
+  "temat": "firewall",
+  "poziom": "łatwy",
+  "czas": 10,
+  "host": "sklep-02",
+  "restart": true,
+  "klienci": [
+    "biuro-01"
+  ]
+}

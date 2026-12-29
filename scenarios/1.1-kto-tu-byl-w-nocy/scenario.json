@@ -1,0 +1,10 @@
+{
+  "id": "1.1",
+  "nazwa": "Kto tu był w nocy",
+  "typ": "Zbadaj",
+  "temat": "logi, tekst w potoku",
+  "poziom": "średni",
+  "czas": 40,
+  "host": "brama-01",
+  "restart": false
+}

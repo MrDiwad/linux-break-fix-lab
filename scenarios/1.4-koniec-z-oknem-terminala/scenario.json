@@ -1,0 +1,10 @@
+{
+  "id": "1.4",
+  "nazwa": "Koniec z oknem terminala",
+  "typ": "Zbuduj",
+  "temat": "systemd",
+  "poziom": "średni",
+  "czas": 35,
+  "host": "mag-01",
+  "restart": true
+}

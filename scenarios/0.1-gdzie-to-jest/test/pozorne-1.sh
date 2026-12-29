@@ -1,0 +1,1 @@
+printf 'plik_db: /srv/firma/magazyn/.cache/sync.ini\nnajwiekszy: /srv/firma/magazyn/.cache/obraz.tmp\nile_log: %s\nwlasciciel: tkowalska\n' "$(find /srv/firma -name '*.log' | wc -l)" > /home/dawid/raport.txt

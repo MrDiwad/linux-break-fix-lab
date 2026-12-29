@@ -1,0 +1,10 @@
+{
+  "id": "0.2",
+  "nazwa": "Raport na dziewiątą",
+  "typ": "Napraw",
+  "temat": "uruchamianie programów",
+  "poziom": "łatwy",
+  "czas": 5,
+  "host": "biuro-01",
+  "restart": false
+}

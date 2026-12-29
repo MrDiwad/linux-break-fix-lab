@@ -1,0 +1,10 @@
+{
+  "id": "1.5",
+  "nazwa": "Kopia o trzeciej",
+  "typ": "Zbuduj",
+  "temat": "skrypty i timery",
+  "poziom": "średni",
+  "czas": 40,
+  "host": "ksieg-01",
+  "restart": true
+}

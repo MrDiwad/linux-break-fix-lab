@@ -1,0 +1,5 @@
+[
+  "„Connection refused” znaczy, że serwer odpowiedział, ale pod tym adresem i portem nikt nie czeka. Porównaj, gdzie dokładnie nasłuchuje usługa, z tym, dokąd łączy się Magda.",
+  "Nasłuchujące gniazda pokazuje `ss` (`man ss`, opcje dla TCP, nasłuchu, numerów i procesów). Przyjrzyj się adresowi przed dwukropkiem, a nie tylko portowi.",
+  "`127.0.0.1` przyjmuje połączenia tylko z tej samej maszyny. Adres jest podany usłudze przy starcie: prześledź w `systemctl cat magazyn`, skąd biorą się jej parametry."
+]

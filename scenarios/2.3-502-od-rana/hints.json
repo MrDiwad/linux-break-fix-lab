@@ -1,0 +1,5 @@
+[
+  "502 zgłasza nginx, gdy nie może się dogadać z tym, co stoi za nim. Sprawdź najpierw, czy aplikacja w ogóle działa, a potem co o próbie połączenia zapisał sam nginx.",
+  "Dziennik błędów nginx to `/var/log/nginx/error.log`. Zwróć uwagę na numer i treść błędu przy `connect()`. Do sprawdzenia całej ścieżki po kolei służy `sudo namei -l` (`man namei`).",
+  "Nginx łączy się przez plik gniazda i do tego potrzebuje praw jak do zwykłego pliku: wejścia do katalogu i zapisu do gniazda. Porównaj, na kim działa nginx (`id www-data`), z właścicielem i grupą gniazda. Pamiętaj, że działający proces nie zauważy nowej grupy, dopóki nie wystartuje ponownie."
+]

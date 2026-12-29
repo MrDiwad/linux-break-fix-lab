@@ -1,0 +1,5 @@
+[
+  "Zacznij od tego, co o swojej usłudze mówi sam systemd: w jakim jest stanie i co zapisała w logach, zanim przestała działać.",
+  "Przydadzą się `man systemctl` i `man journalctl`. Gdy znajdziesz ścieżkę, na którą program narzeka, sprawdź w `man file-hierarchy`, czym różni się jej katalog od `/etc` czy `/var`.",
+  "Katalog, w którym program chce zapisać swój plik, nie istnieje. Zawartość `/run` znika przy każdym restarcie, więc ręczne utworzenie katalogu pomoże tylko do następnego razu. Poszukaj, jak zlecić to systemd: `man systemd.exec` albo `man tmpfiles.d`."
+]

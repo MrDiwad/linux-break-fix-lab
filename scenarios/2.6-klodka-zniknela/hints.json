@@ -1,0 +1,5 @@
+[
+  "Zobacz dokładny powód: co mówi `curl -v https://sklep.firma.lan`? Potem ustal, którego pliku używa nginx.",
+  "Certyfikat odczytasz przez `openssl x509 -in PLIK -noout -subject -dates`. Sprawdź tak wszystkie zamówienia, nie tylko najnowsze.",
+  "`aktualny` to link do jednego z katalogów. Dobry certyfikat musi mieć właściwą datę i właściwą nazwę, a nginx wczytuje pliki tylko przy starcie i przeładowaniu."
+]

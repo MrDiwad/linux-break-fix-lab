@@ -1,0 +1,13 @@
+{
+  "id": "2.4",
+  "nazwa": "Brak miejsca",
+  "typ": "Napraw",
+  "temat": "dyski",
+  "poziom": "średni",
+  "czas": 30,
+  "host": "skan-01",
+  "restart": false,
+  "tmpfs": {
+    "/srv/archiwum": "size=64m,mode=755"
+  }
+}

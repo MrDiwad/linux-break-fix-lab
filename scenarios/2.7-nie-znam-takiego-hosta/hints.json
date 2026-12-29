@@ -1,0 +1,5 @@
+[
+  "Sprawdź tę samą nazwę na dwa sposoby: narzędziem, które pyta serwer DNS bezpośrednio, i zwykłym programem, na przykład `ping` albo `curl`. Czy wynik jest ten sam?",
+  "`dig` pyta od razu serwer DNS, a zwykłe programy pytają system. To, co widzi system, pokaże `getent hosts NAZWA`. Skoro się różnią, problem jest na tym serwerze.",
+  "System ma listę miejsc, w których szuka nazw, i ich kolejność. Trzyma ją `/etc/nsswitch.conf` (`man nsswitch.conf`), w linii `hosts:`."
+]

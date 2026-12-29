@@ -1,0 +1,10 @@
+{
+  "id": "0.6",
+  "nazwa": "Stare ceny",
+  "typ": "Napraw",
+  "temat": "usługi i porty",
+  "poziom": "łatwy",
+  "czas": 10,
+  "host": "cennik-01",
+  "restart": true
+}

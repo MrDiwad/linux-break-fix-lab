@@ -1,0 +1,5 @@
+[
+  "Podziel to na trzy części i sprawdzaj każdą osobno: skrypt, usługa, timer. Zacznij od skryptu uruchamianego ręcznie.",
+  "Datę do nazwy da `date +%F`. Listę kopii możesz posortować i odciąć 7 najnowszych przez `head` albo `tail`. Timer opisują `man systemd.timer` i `man systemd.time`, a gotowe przykłady pokaże `systemctl list-timers`.",
+  "Usługa, która robi swoje i kończy, to `Type=oneshot`. W timerze godzinę ustawia `OnCalendar`, a nadrabianie pominiętych uruchomień `Persistent`. Włączasz timer, nie usługę. Prawa nowych plików zależą od `umask`."
+]

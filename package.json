@@ -1,0 +1,22 @@
+{
+  "name": "poligon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local break-fix lab for learning Linux and DevOps",
+  "scripts": {
+    "start": "node start.js",
+    "test": "node test/scenarios.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/iosevka-charon-mono": "^5.3.1",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/xterm": "^6.0.0",
+    "dockerode": "^5.0.1",
+    "ws": "^8.23.4"
+  }
+}

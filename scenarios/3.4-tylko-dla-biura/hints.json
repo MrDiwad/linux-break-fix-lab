@@ -1,0 +1,5 @@
+[
+  "Obejrzyj obecne reguły z numerami: `sudo ufw status numbered`. Która z nich wpuszcza wszystkich do panelu?",
+  "Reguła może mieć adres źródłowy. W `man ufw` szukaj składni z `from` i `to any port`.",
+  "ufw czyta reguły od góry i stosuje pierwszą pasującą. Nowa reguła dla biura nic nie zmieni, dopóki zostaje stara, która wpuszcza wszystkich."
+]

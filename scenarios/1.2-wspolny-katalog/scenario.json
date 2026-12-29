@@ -1,0 +1,10 @@
+{
+  "id": "1.2",
+  "nazwa": "Wspólny katalog",
+  "typ": "Zbuduj",
+  "temat": "użytkownicy, uprawnienia",
+  "poziom": "średni",
+  "czas": 25,
+  "host": "pliki-01",
+  "restart": true
+}
