@@ -10,7 +10,7 @@ I practise Linux administration by fixing broken servers. Each task is a ticket 
 
 **Next:** backups and restore, disk space, HTTPS certificates, DNS, firewall (ufw and iptables).
 
-**Who did what:** Claude (AI) built the app and the tasks to my specification. I solve the tasks by myself.
+**Who did what:** Claude (AI) built the app and the tasks to my specification. I solve the tasks by myself, sometimes I use built-in hints.
 
 ## All tasks
 
